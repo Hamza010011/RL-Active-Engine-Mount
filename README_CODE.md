@@ -1,7 +1,6 @@
 # Code for the report "Reinforcement learning for an active engine mount"
 
-Hamza Boutera, INF8250AE, Fall 2026. Start with `START_HERE.md` and the report
-(`Boutera_RL_project_report.pdf`, submitted with this package).
+Hamza Boutera, INF8250AE, Fall 2026. Start with `START_HERE.md`.
 
 This package (`Boutera_RL_project_code.zip`) holds the code behind the report's experiments and figures:
 - **the simulator** of the active engine mount (`mount/`, with the harmonic control interface in `harmonic/`);

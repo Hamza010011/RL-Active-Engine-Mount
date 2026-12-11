@@ -2,8 +2,7 @@
 
 Code, stored results and figure generation for the project report **Reinforcement Learning for an Active Engine
 Mount: Training under hidden actuator delay, PPO versus REINFORCE, and how the evaluation can mislead**
-(Hamza Boutera, INF8250AE, Fall 2026). The report is [`Boutera_RL_project_report.pdf`](Boutera_RL_project_report.pdf), in the
-repository's top folder (submitted alongside the code package).
+(Hamza Boutera, INF8250AE, Fall 2026).
 
 - the simulator of the active engine mount (`mount/`, `harmonic/`);
 - the experiments of every stage: training, evaluation and analysis code, configurations, tests, stored results;
