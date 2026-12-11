@@ -1,0 +1,28 @@
+done ppo lr=3e-4 std0=0.3: [modelfree] seed 201: best val J -5.15 dB (prior -0.63 dB), 504000 steps, 99 s
+done ppo lr=3e-4 std0=0.3: [modelfree] seed 201: best val J -5.15 dB (prior -0.63 dB), 504000 steps, 99 s
+done ppo lr=3e-4 std0=0.1: [modelfree] seed 202: best val J -8.59 dB (prior -0.63 dB), 504000 steps, 100 s
+done ppo lr=3e-4 std0=0.1: [modelfree] seed 202: best val J -8.59 dB (prior -0.63 dB), 504000 steps, 100 s
+done ppo lr=3e-4 std0=0.03: [modelfree] seed 204: best val J -11.36 dB (prior -0.63 dB), 504000 steps, 96 s
+done ppo lr=3e-4 std0=0.03: [modelfree] seed 204: best val J -11.36 dB (prior -0.63 dB), 504000 steps, 96 s
+done ppo lr=3e-4 std0=0.05: [modelfree] seed 203: best val J -9.95 dB (prior -0.63 dB), 504000 steps, 97 s
+done ppo lr=3e-4 std0=0.05: [modelfree] seed 203: best val J -9.95 dB (prior -0.63 dB), 504000 steps, 97 s
+done ppo lr=3e-4 std0=0.02: [modelfree] seed 205: best val J -11.09 dB (prior -0.63 dB), 504000 steps, 90 s
+done ppo lr=3e-4 std0=0.02: [modelfree] seed 205: best val J -11.09 dB (prior -0.63 dB), 504000 steps, 90 s
+done ppo lr=3e-4 std0=0.01: [modelfree] seed 206: best val J -9.96 dB (prior -0.63 dB), 504000 steps, 92 s
+done ppo lr=3e-4 std0=0.01: [modelfree] seed 206: best val J -9.96 dB (prior -0.63 dB), 504000 steps, 92 s
+done ppo lr=1e-3 std0=0.3: [modelfree] seed 207: best val J -2.76 dB (prior -0.63 dB), 504000 steps, 87 s
+done ppo lr=1e-3 std0=0.3: [modelfree] seed 207: best val J -2.76 dB (prior -0.63 dB), 504000 steps, 87 s
+done ppo lr=1e-3 std0=0.1: [modelfree] seed 208: best val J -7.56 dB (prior -0.63 dB), 504000 steps, 87 s
+done ppo lr=1e-3 std0=0.1: [modelfree] seed 208: best val J -7.56 dB (prior -0.63 dB), 504000 steps, 87 s
+done ppo lr=1e-3 std0=0.05: [modelfree] seed 209: best val J -10.19 dB (prior -0.63 dB), 504000 steps, 89 s
+done ppo lr=1e-3 std0=0.05: [modelfree] seed 209: best val J -10.19 dB (prior -0.63 dB), 504000 steps, 89 s
+done ppo lr=1e-3 std0=0.03: [modelfree] seed 210: best val J -9.51 dB (prior -0.63 dB), 504000 steps, 89 s
+done ppo lr=1e-3 std0=0.03: [modelfree] seed 210: best val J -9.51 dB (prior -0.63 dB), 504000 steps, 89 s
+done ppo lr=1e-3 std0=0.02: [modelfree] seed 211: best val J -5.13 dB (prior -0.63 dB), 504000 steps, 91 s
+done ppo lr=1e-3 std0=0.02: [modelfree] seed 211: best val J -5.13 dB (prior -0.63 dB), 504000 steps, 91 s
+done ppo lr=1e-3 std0=0.01: [modelfree] seed 212: best val J -3.04 dB (prior -0.63 dB), 504000 steps, 91 s
+done ppo lr=1e-3 std0=0.01: [modelfree] seed 212: best val J -3.04 dB (prior -0.63 dB), 504000 steps, 91 s
+done sac G=4 lr=3e-4 h=-1: [sac modelfree] seed 301: 504000 steps, val J best -0.63 dB, final 0.81 dB, train 511 s, eval 3 s
+done sac G=4 lr=3e-4 h=-1: [sac modelfree] seed 301: 504000 steps, val J best -0.63 dB, final 0.81 dB, train 511 s, eval 3 s
+done sac G=4 lr=3e-4 h=-2: [sac modelfree] seed 302: 504000 steps, val J best -0.63 dB, final 0.84 dB, train 512 s, eval 4 s
+done sac G=4 lr=3e-4 h=-2: [sac modelfree] seed 302: 504000 steps, val J best -0.63 dB, final 0.84 dB, train 512 s, eval 4 s

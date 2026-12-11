@@ -1,0 +1,18 @@
+{
+ "RE0": {
+  "lr": 0.0003,
+  "val_db": -11.311439902961208,
+  "runs": 12,
+  "interactions": 12024000,
+  "hours": 0.504177861544821,
+  "edge_extension": null
+ },
+ "RER": {
+  "lr": 0.0003,
+  "val_db": -11.767628568498994,
+  "runs": 12,
+  "interactions": 12024000,
+  "hours": 0.5169330672423045,
+  "edge_extension": null
+ }
+}

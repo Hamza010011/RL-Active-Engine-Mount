@@ -1,0 +1,60 @@
+done ppo seed 1: [modelfree] seed 1: 504000 steps, val J best -11.69 dB, final -11.69 dB, 85 s
+done ppo seed 1: [modelfree] seed 1: 504000 steps, val J best -11.69 dB, final -11.69 dB, 85 s
+done ppo seed 0: [modelfree] seed 0: 504000 steps, val J best -12.32 dB, final -12.32 dB, 91 s
+done ppo seed 0: [modelfree] seed 0: 504000 steps, val J best -12.32 dB, final -12.32 dB, 91 s
+done ppo seed 2: [modelfree] seed 2: 504000 steps, val J best -11.06 dB, final -11.06 dB, 85 s
+done ppo seed 2: [modelfree] seed 2: 504000 steps, val J best -11.06 dB, final -11.06 dB, 85 s
+done ppo seed 3: [modelfree] seed 3: 504000 steps, val J best -11.23 dB, final -10.21 dB, 85 s
+done ppo seed 3: [modelfree] seed 3: 504000 steps, val J best -11.23 dB, final -10.21 dB, 85 s
+done ppo seed 4: [modelfree] seed 4: 504000 steps, val J best -10.24 dB, final -10.05 dB, 84 s
+done ppo seed 4: [modelfree] seed 4: 504000 steps, val J best -10.24 dB, final -10.05 dB, 84 s
+done ppo seed 5: [modelfree] seed 5: 504000 steps, val J best -10.69 dB, final -10.69 dB, 85 s
+done ppo seed 5: [modelfree] seed 5: 504000 steps, val J best -10.69 dB, final -10.69 dB, 85 s
+done ppo seed 6: [modelfree] seed 6: 504000 steps, val J best -9.23 dB, final -7.32 dB, 85 s
+done ppo seed 6: [modelfree] seed 6: 504000 steps, val J best -9.23 dB, final -7.32 dB, 85 s
+done ppo seed 7: [modelfree] seed 7: 504000 steps, val J best -10.78 dB, final -10.74 dB, 88 s
+done ppo seed 7: [modelfree] seed 7: 504000 steps, val J best -10.78 dB, final -10.74 dB, 88 s
+done ppo seed 8: [modelfree] seed 8: 504000 steps, val J best -11.26 dB, final -10.98 dB, 83 s
+done ppo seed 8: [modelfree] seed 8: 504000 steps, val J best -11.26 dB, final -10.98 dB, 83 s
+done ppo seed 9: [modelfree] seed 9: 504000 steps, val J best -11.13 dB, final -11.13 dB, 83 s
+done ppo seed 9: [modelfree] seed 9: 504000 steps, val J best -11.13 dB, final -11.13 dB, 83 s
+done td3 seed 0: [td3 modelfree] seed 0: 504000 steps, val J best -0.63 dB, final 1.60 dB, train 333 s, eval 3 s
+done td3 seed 0: [td3 modelfree] seed 0: 504000 steps, val J best -0.63 dB, final 1.60 dB, train 333 s, eval 3 s
+done td3 seed 1: [td3 modelfree] seed 1: 504000 steps, val J best -0.63 dB, final 2.53 dB, train 347 s, eval 4 s
+done td3 seed 1: [td3 modelfree] seed 1: 504000 steps, val J best -0.63 dB, final 2.53 dB, train 347 s, eval 4 s
+done td3 seed 2: [td3 modelfree] seed 2: 504000 steps, val J best -0.63 dB, final 1.66 dB, train 331 s, eval 3 s
+done td3 seed 2: [td3 modelfree] seed 2: 504000 steps, val J best -0.63 dB, final 1.66 dB, train 331 s, eval 3 s
+done td3 seed 3: [td3 modelfree] seed 3: 504000 steps, val J best -0.63 dB, final 1.53 dB, train 333 s, eval 4 s
+done td3 seed 3: [td3 modelfree] seed 3: 504000 steps, val J best -0.63 dB, final 1.53 dB, train 333 s, eval 4 s
+done td3 seed 4: [td3 modelfree] seed 4: 504000 steps, val J best -0.63 dB, final 1.83 dB, train 331 s, eval 4 s
+done td3 seed 4: [td3 modelfree] seed 4: 504000 steps, val J best -0.63 dB, final 1.83 dB, train 331 s, eval 4 s
+done td3 seed 5: [td3 modelfree] seed 5: 504000 steps, val J best -0.63 dB, final 2.35 dB, train 330 s, eval 3 s
+done td3 seed 5: [td3 modelfree] seed 5: 504000 steps, val J best -0.63 dB, final 2.35 dB, train 330 s, eval 3 s
+done td3 seed 6: [td3 modelfree] seed 6: 504000 steps, val J best -0.63 dB, final 1.71 dB, train 326 s, eval 4 s
+done td3 seed 6: [td3 modelfree] seed 6: 504000 steps, val J best -0.63 dB, final 1.71 dB, train 326 s, eval 4 s
+done td3 seed 7: [td3 modelfree] seed 7: 504000 steps, val J best -0.63 dB, final 1.18 dB, train 328 s, eval 3 s
+done td3 seed 7: [td3 modelfree] seed 7: 504000 steps, val J best -0.63 dB, final 1.18 dB, train 328 s, eval 3 s
+done td3 seed 8: [td3 modelfree] seed 8: 504000 steps, val J best -0.63 dB, final 1.51 dB, train 330 s, eval 3 s
+done td3 seed 8: [td3 modelfree] seed 8: 504000 steps, val J best -0.63 dB, final 1.51 dB, train 330 s, eval 3 s
+done td3 seed 9: [td3 modelfree] seed 9: 504000 steps, val J best -0.63 dB, final 2.69 dB, train 328 s, eval 3 s
+done td3 seed 9: [td3 modelfree] seed 9: 504000 steps, val J best -0.63 dB, final 2.69 dB, train 328 s, eval 3 s
+done sac seed 1: [sac modelfree] seed 1: 504000 steps, val J best -0.63 dB, final 0.09 dB, train 502 s, eval 3 s
+done sac seed 1: [sac modelfree] seed 1: 504000 steps, val J best -0.63 dB, final 0.09 dB, train 502 s, eval 3 s
+done sac seed 0: [sac modelfree] seed 0: 504000 steps, val J best -0.63 dB, final 1.30 dB, train 503 s, eval 3 s
+done sac seed 0: [sac modelfree] seed 0: 504000 steps, val J best -0.63 dB, final 1.30 dB, train 503 s, eval 3 s
+done sac seed 3: [sac modelfree] seed 3: 504000 steps, val J best -0.63 dB, final 0.57 dB, train 496 s, eval 3 s
+done sac seed 3: [sac modelfree] seed 3: 504000 steps, val J best -0.63 dB, final 0.57 dB, train 496 s, eval 3 s
+done sac seed 2: [sac modelfree] seed 2: 504000 steps, val J best -0.63 dB, final 0.13 dB, train 497 s, eval 3 s
+done sac seed 2: [sac modelfree] seed 2: 504000 steps, val J best -0.63 dB, final 0.13 dB, train 497 s, eval 3 s
+done sac seed 4: [sac modelfree] seed 4: 504000 steps, val J best -0.63 dB, final 1.07 dB, train 499 s, eval 3 s
+done sac seed 4: [sac modelfree] seed 4: 504000 steps, val J best -0.63 dB, final 1.07 dB, train 499 s, eval 3 s
+done sac seed 5: [sac modelfree] seed 5: 504000 steps, val J best -0.91 dB, final -0.91 dB, train 502 s, eval 4 s
+done sac seed 5: [sac modelfree] seed 5: 504000 steps, val J best -0.91 dB, final -0.91 dB, train 502 s, eval 4 s
+done sac seed 6: [sac modelfree] seed 6: 504000 steps, val J best -0.63 dB, final 0.63 dB, train 505 s, eval 3 s
+done sac seed 6: [sac modelfree] seed 6: 504000 steps, val J best -0.63 dB, final 0.63 dB, train 505 s, eval 3 s
+done sac seed 7: [sac modelfree] seed 7: 504000 steps, val J best -0.63 dB, final 0.34 dB, train 502 s, eval 3 s
+done sac seed 7: [sac modelfree] seed 7: 504000 steps, val J best -0.63 dB, final 0.34 dB, train 502 s, eval 3 s
+done sac seed 8: [sac modelfree] seed 8: 504000 steps, val J best -1.02 dB, final 0.89 dB, train 511 s, eval 4 s
+done sac seed 8: [sac modelfree] seed 8: 504000 steps, val J best -1.02 dB, final 0.89 dB, train 511 s, eval 4 s
+done sac seed 9: [sac modelfree] seed 9: 504000 steps, val J best -0.63 dB, final 0.96 dB, train 511 s, eval 4 s
+done sac seed 9: [sac modelfree] seed 9: 504000 steps, val J best -0.63 dB, final 0.96 dB, train 511 s, eval 4 s

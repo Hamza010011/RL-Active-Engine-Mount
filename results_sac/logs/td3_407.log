@@ -1,0 +1,6 @@
+[td3 modelfree] seed 407 step  102000 val J 1.7349 (best 0.8658)
+[td3 modelfree] seed 407 step  204000 val J 1.6663 (best 0.8658)
+[td3 modelfree] seed 407 step  300000 val J 1.8517 (best 0.8658)
+[td3 modelfree] seed 407 step  402000 val J 1.8687 (best 0.8658)
+[td3 modelfree] seed 407 step  504000 val J 1.6305 (best 0.8658)
+[td3 modelfree] seed 407: 504000 steps, val J best -0.63 dB, final 2.12 dB, train 1169 s, eval 4 s

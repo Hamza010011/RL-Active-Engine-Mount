@@ -1,0 +1,3 @@
+natural [Hz] [ 1.07526004 10.32232127] damped [Hz] [ 1.05110874 10.25775491] damping ratios [0.21075408 0.11167327]
+Floquet limits: {np.int64(1000): np.float64(0.00741), np.int64(1200): np.float64(0.00988), np.int64(1500): np.float64(0.01396), np.int64(1600): np.float64(0.01536), np.int64(2000): np.float64(0.0209), np.int64(2400): np.float64(0.02612), np.int64(2500): np.float64(0.02734), np.int64(3000): np.float64(0.03297), np.int64(4000): np.float64(0.04189), np.int64(4800): np.float64(0.04737)}
+stability limit: bm=600 7.30e-03..4.74e-02   bm=50 7.96e-04..9.28e-03

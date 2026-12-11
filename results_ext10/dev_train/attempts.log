@@ -1,0 +1,4 @@
+2026-12-10 15:57:14 [A] start FRS seed 992402 attempt 1
+2026-12-10 15:57:18 [A] done FRS seed 992402: 18000 interactions, 0.1 min, finite=True, last-rollout reward -1.1189
+2026-12-10 15:57:18 [A] start FRS seed 992403 attempt 1
+2026-12-10 15:57:22 [A] done FRS seed 992403: 18000 interactions, 0.1 min, finite=True, last-rollout reward -1.6957

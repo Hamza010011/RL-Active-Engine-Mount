@@ -1,0 +1,6 @@
+[sac modelfree] seed 304 step  102000 val J 1.3001 (best 0.8658) alpha 1.52e-02
+[sac modelfree] seed 304 step  204000 val J 1.4407 (best 0.8658) alpha 1.44e-02
+[sac modelfree] seed 304 step  300000 val J 1.3924 (best 0.8658) alpha 1.33e-02
+[sac modelfree] seed 304 step  402000 val J 1.2133 (best 0.8658) alpha 9.73e-03
+[sac modelfree] seed 304 step  504000 val J 1.2491 (best 0.8658) alpha 8.52e-03
+[sac modelfree] seed 304: 504000 steps, val J best -0.63 dB, final 0.97 dB, train 603 s, eval 4 s

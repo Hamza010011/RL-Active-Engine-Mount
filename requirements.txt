@@ -1,0 +1,17 @@
+# Exact versions of the environment in which every result was produced (Python 3.13, Linux x86_64).
+# Install with:  pip install -r requirements.txt
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.67.0
+kiwisolver==1.5.1
+packaging==26.3
+pillow==12.3.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+six==1.17.0
+pytest==9.1.1
+iniconfig==2.3.0
+pluggy==1.6.0

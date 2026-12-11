@@ -1,0 +1,80 @@
+2026-12-04 17:44:24 [A] start H0 seed 990610 attempt 1
+2026-12-04 17:44:24 [B] start HR seed 990610 attempt 1
+2026-12-04 17:44:27 [A] done H0 seed 990610: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.0219
+2026-12-04 17:44:27 [A] start H0 seed 990611 attempt 1
+2026-12-04 17:44:27 [B] done HR seed 990610: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.0081
+2026-12-04 17:44:27 [B] start HR seed 990611 attempt 1
+2026-12-04 17:44:31 [A] done H0 seed 990611: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.2131
+2026-12-04 17:44:31 [A] start H0 seed 990612 attempt 1
+2026-12-04 17:44:31 [B] done HR seed 990611: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.1617
+2026-12-04 17:44:31 [B] start HR seed 990612 attempt 1
+2026-12-04 17:44:34 [A] done H0 seed 990612: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.1080
+2026-12-04 17:44:34 [A] start H0 seed 990613 attempt 1
+2026-12-04 17:44:34 [B] done HR seed 990612: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.1811
+2026-12-04 17:44:34 [B] start HR seed 990613 attempt 1
+2026-12-04 17:44:37 [A] done H0 seed 990613: 12000 interactions, 0.1 min, finite=True, last-rollout reward -0.7556
+2026-12-04 17:44:37 [A] start H0 seed 990614 attempt 1
+2026-12-04 17:44:38 [B] done HR seed 990613: 12000 interactions, 0.1 min, finite=True, last-rollout reward -0.8908
+2026-12-04 17:44:38 [B] start HR seed 990614 attempt 1
+2026-12-04 17:44:41 [A] done H0 seed 990614: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.6303
+2026-12-04 17:44:41 [A] start H0 seed 990615 attempt 1
+2026-12-04 17:44:42 [B] done HR seed 990614: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.5913
+2026-12-04 17:44:42 [B] start HR seed 990615 attempt 1
+2026-12-04 17:44:44 [A] done H0 seed 990615: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.0101
+2026-12-04 17:44:44 [A] start H0 seed 990616 attempt 1
+2026-12-04 17:44:46 [B] done HR seed 990615: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.1400
+2026-12-04 17:44:46 [B] start HR seed 990616 attempt 1
+2026-12-04 17:44:48 [A] done H0 seed 990616: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.0170
+2026-12-04 17:44:48 [A] start H0 seed 990617 attempt 1
+2026-12-04 17:44:49 [B] done HR seed 990616: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.0865
+2026-12-04 17:44:49 [B] start HR seed 990617 attempt 1
+2026-12-04 17:44:52 [A] done H0 seed 990617: 12000 interactions, 0.1 min, finite=True, last-rollout reward -0.9132
+2026-12-04 17:44:52 [A] start H0 seed 990618 attempt 1
+2026-12-04 17:44:53 [B] done HR seed 990617: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.0570
+2026-12-04 17:44:53 [B] start HR seed 990618 attempt 1
+2026-12-04 17:44:55 [A] done H0 seed 990618: 12000 interactions, 0.1 min, finite=True, last-rollout reward -0.9921
+2026-12-04 17:44:55 [A] start H0 seed 990619 attempt 1
+2026-12-04 17:44:57 [B] done HR seed 990618: 12000 interactions, 0.1 min, finite=True, last-rollout reward -1.0117
+2026-12-04 17:44:57 [B] start HR seed 990619 attempt 1
+2026-12-04 17:44:59 [A] done H0 seed 990619: 12000 interactions, 0.1 min, finite=True, last-rollout reward -0.8865
+2026-12-04 17:44:59 [A] start F0 seed 990610 attempt 1
+2026-12-04 17:45:01 [B] done HR seed 990619: 12000 interactions, 0.1 min, finite=True, last-rollout reward -0.9781
+2026-12-04 17:45:01 [B] start FR seed 990610 attempt 1
+2026-12-04 17:45:01 [A] done F0 seed 990610: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1732
+2026-12-04 17:45:01 [A] start F0 seed 990611 attempt 1
+2026-12-04 17:45:03 [B] done FR seed 990610: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1857
+2026-12-04 17:45:03 [B] start FR seed 990611 attempt 1
+2026-12-04 17:45:03 [A] done F0 seed 990611: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1167
+2026-12-04 17:45:03 [A] start F0 seed 990612 attempt 1
+2026-12-04 17:45:05 [B] done FR seed 990611: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.0872
+2026-12-04 17:45:05 [B] start FR seed 990612 attempt 1
+2026-12-04 17:45:05 [A] done F0 seed 990612: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1136
+2026-12-04 17:45:05 [A] start F0 seed 990613 attempt 1
+2026-12-04 17:45:06 [B] done FR seed 990612: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.0650
+2026-12-04 17:45:06 [B] start FR seed 990613 attempt 1
+2026-12-04 17:45:07 [A] done F0 seed 990613: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1744
+2026-12-04 17:45:07 [A] start F0 seed 990614 attempt 1
+2026-12-04 17:45:08 [B] done FR seed 990613: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1283
+2026-12-04 17:45:08 [B] start FR seed 990614 attempt 1
+2026-12-04 17:45:08 [A] done F0 seed 990614: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.2095
+2026-12-04 17:45:08 [A] start F0 seed 990615 attempt 1
+2026-12-04 17:45:10 [A] done F0 seed 990615: 12000 interactions, 0.0 min, finite=True, last-rollout reward -0.9559
+2026-12-04 17:45:10 [A] start FR seed 990615 attempt 1
+2026-12-04 17:45:10 [B] done FR seed 990614: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.3372
+2026-12-04 17:45:10 [B] start F0 seed 990616 attempt 1
+2026-12-04 17:45:12 [A] done FR seed 990615: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.0249
+2026-12-04 17:45:12 [A] start FR seed 990616 attempt 1
+2026-12-04 17:45:12 [B] done F0 seed 990616: 12000 interactions, 0.0 min, finite=True, last-rollout reward -0.9169
+2026-12-04 17:45:12 [B] start F0 seed 990617 attempt 1
+2026-12-04 17:45:14 [A] done FR seed 990616: 12000 interactions, 0.0 min, finite=True, last-rollout reward -0.9447
+2026-12-04 17:45:14 [A] start FR seed 990617 attempt 1
+2026-12-04 17:45:14 [B] done F0 seed 990617: 12000 interactions, 0.0 min, finite=True, last-rollout reward -0.9303
+2026-12-04 17:45:14 [B] start F0 seed 990618 attempt 1
+2026-12-04 17:45:16 [A] done FR seed 990617: 12000 interactions, 0.0 min, finite=True, last-rollout reward -0.9085
+2026-12-04 17:45:16 [A] start FR seed 990618 attempt 1
+2026-12-04 17:45:16 [B] done F0 seed 990618: 12000 interactions, 0.0 min, finite=True, last-rollout reward -0.9315
+2026-12-04 17:45:16 [B] start F0 seed 990619 attempt 1
+2026-12-04 17:45:18 [A] done FR seed 990618: 12000 interactions, 0.0 min, finite=True, last-rollout reward -0.9813
+2026-12-04 17:45:18 [A] start FR seed 990619 attempt 1
+2026-12-04 17:45:18 [B] done F0 seed 990619: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1525
+2026-12-04 17:45:19 [A] done FR seed 990619: 12000 interactions, 0.0 min, finite=True, last-rollout reward -1.1836

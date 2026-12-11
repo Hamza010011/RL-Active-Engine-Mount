@@ -1,0 +1,2 @@
+6000 interactions: max |actor change| = 0.000e+00  (unchanged)
+12000 interactions: max |actor change| = 4.639e-02  (changed)

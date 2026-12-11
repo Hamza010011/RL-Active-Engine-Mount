@@ -1,0 +1,37 @@
+{
+ "arm": "F0",
+ "seed": 990611,
+ "env_seed": 993611,
+ "delay": "nominal",
+ "lags": "none",
+ "obs_dim": 39,
+ "steps": 12000,
+ "rollouts": 2,
+ "hp": {
+  "lr": 0.001,
+  "std0": 0.02
+ },
+ "finite": true,
+ "checkpoint": "final",
+ "policy_file": "results_ext6/dev_train/policies/F0_990611_final.npz",
+ "policy_sha256": "d234f9965789c986030dc808ab924635dbe161adb68fde9bc6d304d380dc4505",
+ "plan_sha256": "dev",
+ "code_sha256": "d7e69a889883ce4e37a183d04b9d8f8d997237279d813c18cfe833ca9165a3b8",
+ "attempt": 1,
+ "seconds": 2.0381569862365723,
+ "utc_end": "2026-12-04 17:45:03",
+ "worker": "A",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "train_reward_per_rollout": [
+  -1.0531645463645236,
+  -1.1167449856355067
+ ],
+ "delay_counts": [
+  32,
+  0,
+  0,
+  0,
+  0
+ ]
+}

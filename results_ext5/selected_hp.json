@@ -1,0 +1,29 @@
+{
+ "ffrand": {
+  "delay": "rand",
+  "lags": "none",
+  "lr": 0.0003,
+  "std0": 0.02,
+  "tune_seed": 502,
+  "best_db": -13.276345658168774,
+  "final_db": -13.079271258837409
+ },
+ "hnom": {
+  "delay": "nominal",
+  "lags": "dense12",
+  "lr": 0.001,
+  "std0": 0.02,
+  "tune_seed": 523,
+  "best_db": -12.716794555961219,
+  "final_db": -12.716794555961219
+ },
+ "hrand": {
+  "delay": "rand",
+  "lags": "spaced",
+  "lr": 0.0003,
+  "std0": 0.02,
+  "tune_seed": 549,
+  "best_db": -13.162076813983859,
+  "final_db": -13.162076813983859
+ }
+}

@@ -1,0 +1,4 @@
+sac {'lr': 0.0003, 'target_entropy': -1.0} best val J 0.0575  (137 s)
+sac {'lr': 0.0003, 'target_entropy': -2.0} best val J 0.0424  (156 s)
+sac {'lr': 0.001, 'target_entropy': -1.0} best val J 0.0344  (166 s)
+sac {'lr': 0.001, 'target_entropy': -2.0} best val J 0.0383  (170 s)

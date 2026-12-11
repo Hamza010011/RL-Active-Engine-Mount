@@ -1,0 +1,14 @@
+--- results_ext6/correction/analyze_frozen.py.txt	2026-12-04 22:29:23.503550316 +0000
++++ results_ext6/correction/analyze_corrected.py.txt	2026-12-04 22:29:23.504840274 +0000
+@@ -78,7 +78,10 @@
+     lab = f"{arms[0]} vs {arms[1]}" if len(arms) == 2 else "interaction"
+     L.append(f"| {hid} | {lab} | {ms(d):.0f} ms | {kind} | {fmt(r)} | {r[3]:.3f} / {r[4]:.3f} | {nb:,} | {v} |")
+ for arch, a, b in (("feedforward (F)", "R2-F", "N0-F"), ("history (H)", "R2-H", "N0-H")):
+-    ok = S[a]["verdict"].endswith("(superiority shown)") and S[b]["verdict"].startswith("non-inferior")
++    # decided on the interval endpoints (the verdict text "non-inferiority not shown" also starts with "non-inferior";
++    # correction recorded in results_ext6/DEVIATIONS.md)
++    ok = (S[a]["verdict"] != "numerically unresolved" and S[b]["verdict"] != "numerically unresolved"
++          and S[a]["result"][2] < 0 and S[b]["result"][2] < MARGIN)
+     S[f"criterion|{arch}"] = bool(ok)
+     L.append(f"\nRelative robustness criterion, {arch}: {'MET' if ok else 'not met'} (requires {a} and {b}).")
+ 

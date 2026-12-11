@@ -1,0 +1,4 @@
+td3 {'lr': 0.0003, 'expl': 0.2} best val J 0.0675  (117 s)
+td3 {'lr': 0.0003, 'expl': 0.1} best val J 0.0560  (112 s)
+td3 {'lr': 0.001, 'expl': 0.2} best val J 0.0367  (105 s)
+td3 {'lr': 0.001, 'expl': 0.1} best val J 0.0387  (98 s)

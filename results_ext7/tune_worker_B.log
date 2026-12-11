@@ -1,0 +1,12 @@
+[B] done RE0_lr0.0001_s7002: 1002000 interactions, 2.6 min, final validation J -11.11 dB
+[B] done RE0_lr0.0003_s7004: 1002000 interactions, 2.5 min, final validation J -11.09 dB
+[B] done RE0_lr0.001_s7006: 1002000 interactions, 2.5 min, final validation J -6.70 dB
+[B] done RE0_lr0.003_s7008: 1002000 interactions, 2.5 min, final validation J 2.97 dB
+[B] done RE0_lr0.01_s7010: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+[B] done RE0_lr0.03_s7012: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+[B] done RER_lr0.0001_s7022: 1002000 interactions, 2.6 min, final validation J -9.63 dB
+[B] done RER_lr0.0003_s7023: 1002000 interactions, 2.6 min, final validation J -12.02 dB
+[B] done RER_lr0.001_s7025: 1002000 interactions, 2.6 min, final validation J -6.54 dB
+[B] done RER_lr0.003_s7027: 1002000 interactions, 2.6 min, final validation J 3.01 dB
+[B] done RER_lr0.01_s7029: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+[B] done RER_lr0.03_s7031: 1002000 interactions, 2.5 min, final validation J 3.01 dB

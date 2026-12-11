@@ -1,0 +1,6 @@
+[sac modelfree] seed 8 step  102000 val J 1.0662 (best 0.8658) alpha 6.85e-03
+[sac modelfree] seed 8 step  204000 val J 0.7910 (best 0.7910) alpha 6.43e-03
+[sac modelfree] seed 8 step  300000 val J 1.1382 (best 0.7910) alpha 5.17e-03
+[sac modelfree] seed 8 step  402000 val J 1.0878 (best 0.7910) alpha 4.83e-03
+[sac modelfree] seed 8 step  504000 val J 1.2263 (best 0.7910) alpha 3.96e-03
+[sac modelfree] seed 8: 504000 steps, val J best -1.02 dB, final 0.89 dB, train 511 s, eval 4 s

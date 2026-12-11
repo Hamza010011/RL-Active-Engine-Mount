@@ -1,0 +1,262 @@
+{
+ "J_db|interp|fixed_J": [
+  -6.271745981620329,
+  -6.795496266855618,
+  -5.790508233733092
+ ],
+ "J_db|extrap|fixed_J": [
+  -8.764942418295009,
+  -9.396927834259936,
+  -8.17744044394361
+ ],
+ "J_db|interp|huang": [
+  -6.354569422981776,
+  -6.891541469059917,
+  -5.861462522849251
+ ],
+ "J_db|extrap|huang": [
+  -8.85292767571157,
+  -9.482901447301495,
+  -8.26540436934798
+ ],
+ "J_db|interp|ets": [
+  -7.165158678706974,
+  -7.923925993836388,
+  -6.479512109522572
+ ],
+ "J_db|extrap|ets": [
+  -10.267904160602178,
+  -11.297423166895456,
+  -9.308999237432076
+ ],
+ "J_db|interp|sac": [
+  -5.9322996446276814,
+  -6.843083291139871,
+  -5.095121303854258
+ ],
+ "J_db|extrap|sac": [
+  -8.484671778369123,
+  -10.075932212049477,
+  -6.917640494115257
+ ],
+ "J_db|interp|td3": [
+  -6.092530113294245,
+  -7.116247721271611,
+  -5.170549885234918
+ ],
+ "J_db|extrap|td3": [
+  -9.25803201870705,
+  -10.409036869186616,
+  -8.236187257249739
+ ],
+ "J_db|interp|ppo": [
+  -7.295539908468131,
+  -8.104298263942907,
+  -6.567044200181527
+ ],
+ "J_db|extrap|ppo": [
+  -10.909245720031247,
+  -11.760586833253917,
+  -10.114363703720466
+ ],
+ "macro_pubBest": "PPO",
+ "macro_pubRlEtsI": -0.13038122976115674,
+ "macro_pubRlEtsIlo": -0.29552421924448763,
+ "macro_pubRlEtsIhi": 0.021819118740721084,
+ "macro_pubRlEtsIabs": 0.13038122976115674,
+ "ratio|interp|ppo|ets": [
+  -0.13038122976115674,
+  -0.29552421924448763,
+  0.021819118740721084,
+  0.0006715047610000775,
+  0.0008174857135673838
+ ],
+ "macro_pubRlFixI": -1.0237939268478016,
+ "macro_pubRlFixIlo": -1.4229396442771278,
+ "macro_pubRlFixIhi": -0.6793375877064148,
+ "macro_pubRlFixIabs": 1.0237939268478016,
+ "ratio|interp|ppo|fixed_J": [
+  -1.0237939268478016,
+  -1.4229396442771278,
+  -0.6793375877064148,
+  0.0021800518688043107,
+  0.0013367558022741523
+ ],
+ "macro_pubEtsFixI": -0.8934126970866451,
+ "macro_pubEtsFixIlo": -1.2311685722678887,
+ "macro_pubEtsFixIhi": -0.602125251397959,
+ "macro_pubEtsFixIabs": 0.8934126970866451,
+ "ratio|interp|ets|fixed_J": [
+  -0.8934126970866451,
+  -1.2311685722678887,
+  -0.602125251397959,
+  0.001483183403945731,
+  0.0014410587516420072
+ ],
+ "macro_pubVssFixI": -0.08282344136144756,
+ "macro_pubVssFixIlo": -0.10335066216570381,
+ "macro_pubVssFixIhi": -0.06300651150637628,
+ "macro_pubVssFixIabs": 0.08282344136144756,
+ "ratio|interp|huang|fixed_J": [
+  -0.08282344136144756,
+  -0.10335066216570381,
+  -0.06300651150637628,
+  0.0001038949795707051,
+  5.1406858070936396e-05
+ ],
+ "macro_pubSacFixI": 0.3394463369926478,
+ "macro_pubSacFixIlo": -0.25554323935895357,
+ "macro_pubSacFixIhi": 0.9043042971072986,
+ "macro_pubSacFixIabs": 0.3394463369926478,
+ "ratio|interp|sac|fixed_J": [
+  0.3394463369926478,
+  -0.25554323935895357,
+  0.9043042971072986,
+  0.002591503262970067,
+  0.0035660865346889086
+ ],
+ "macro_pubTdtFixI": 0.17921586832608433,
+ "macro_pubTdtFixIlo": -0.5520302896822634,
+ "macro_pubTdtFixIhi": 0.8761581917283038,
+ "macro_pubTdtFixIabs": 0.17921586832608433,
+ "ratio|interp|td3|fixed_J": [
+  0.17921586832608433,
+  -0.5520302896822634,
+  0.8761581917283038,
+  0.0016088547189113261,
+  0.003001950057428944
+ ],
+ "macro_pubJFixI": -6.271745981620329,
+ "macro_pubJEtsI": -7.165158678706974,
+ "macro_pubJRlI": -7.295539908468131,
+ "macro_pubJVssI": -6.354569422981776,
+ "macro_pubAdjEtsIlo": -0.34559731480129463,
+ "macro_pubAdjEtsIhi": 0.06685371860434669,
+ "macro_pubAdjFixIlo": -1.5339883327239974,
+ "macro_pubAdjFixIhi": -0.5896023054419319,
+ "macro_pubRlEtsX": -0.641341559429067,
+ "macro_pubRlEtsXlo": -1.367389082094747,
+ "macro_pubRlEtsXhi": 0.021565635206122622,
+ "macro_pubRlEtsXabs": 0.641341559429067,
+ "ratio|extrap|ppo|ets": [
+  -0.641341559429067,
+  -1.367389082094747,
+  0.021565635206122622,
+  0.0032485269161603996,
+  0.003178815213052901
+ ],
+ "macro_pubRlFixX": -2.144303301736237,
+ "macro_pubRlFixXlo": -2.571445744296984,
+ "macro_pubRlFixXhi": -1.7497875027235168,
+ "macro_pubRlFixXabs": 2.144303301736237,
+ "ratio|extrap|ppo|fixed_J": [
+  -2.144303301736237,
+  -2.571445744296984,
+  -1.7497875027235168,
+  0.0024026476122536366,
+  0.002369575945354871
+ ],
+ "macro_pubEtsFixX": -1.50296174230717,
+ "macro_pubEtsFixXlo": -2.211166260172247,
+ "macro_pubEtsFixXhi": -0.7747912431880115,
+ "macro_pubEtsFixXabs": 1.50296174230717,
+ "ratio|extrap|ets|fixed_J": [
+  -1.50296174230717,
+  -2.211166260172247,
+  -0.7747912431880115,
+  0.0020079154391100863,
+  0.0038109451741673303
+ ],
+ "macro_pubVssFixX": -0.08798525741656155,
+ "macro_pubVssFixXlo": -0.09796308092028685,
+ "macro_pubVssFixXhi": -0.07752678405269553,
+ "macro_pubVssFixXabs": 0.08798525741656155,
+ "ratio|extrap|huang|fixed_J": [
+  -0.08798525741656155,
+  -0.09796308092028685,
+  -0.07752678405269553,
+  2.6267820263121448e-05,
+  3.5418223803704205e-05
+ ],
+ "macro_pubSacFixX": 0.28027063992588536,
+ "macro_pubSacFixXlo": -1.1311135731396218,
+ "macro_pubSacFixXhi": 1.755087486105704,
+ "macro_pubSacFixXabs": 0.28027063992588536,
+ "ratio|extrap|sac|fixed_J": [
+  0.28027063992588536,
+  -1.1311135731396218,
+  1.755087486105704,
+  0.004638090951244688,
+  0.0077945516572547205
+ ],
+ "macro_pubTdtFixX": -0.4930896004120419,
+ "macro_pubTdtFixXlo": -1.4522843808009078,
+ "macro_pubTdtFixXhi": 0.43133286866870285,
+ "macro_pubTdtFixXabs": 0.4930896004120419,
+ "ratio|extrap|td3|fixed_J": [
+  -0.4930896004120419,
+  -1.4522843808009078,
+  0.43133286866870285,
+  0.0060930776711319275,
+  0.004650526937136472
+ ],
+ "macro_pubJFixX": -8.764942418295009,
+ "macro_pubJEtsX": -10.267904160602178,
+ "macro_pubJRlX": -10.909245720031247,
+ "macro_pubJVssX": -8.85292767571157,
+ "macro_pubAdjEtsXlo": -1.5982600157888491,
+ "macro_pubAdjEtsXhi": 0.18974832516393292,
+ "macro_pubAdjFixXlo": -2.6869995036799637,
+ "macro_pubAdjFixXhi": -1.641941333187816,
+ "macro_pubSevEtsFast": -0.1536843373343555,
+ "macro_pubSevEtsFastlo": -0.21474582116180627,
+ "macro_pubSevEtsFasthi": -0.09071448944227303,
+ "macro_pubSevEtsFastabs": 0.1536843373343555,
+ "macro_pubSevEtsSlow": -1.9996475823092474,
+ "macro_pubSevEtsSlowlo": -2.512452580485156,
+ "macro_pubSevEtsSlowhi": -1.4824976003223012,
+ "macro_pubSevEtsSlowabs": 1.9996475823092474,
+ "macro_pubSevRlFast": -0.012945972628933156,
+ "macro_pubSevRlFastlo": -0.13225690693550887,
+ "macro_pubSevRlFasthi": 0.1214612727633582,
+ "macro_pubSevRlFastabs": 0.012945972628933156,
+ "macro_pubSevRlSlow": -3.36603731899762,
+ "macro_pubSevRlSlowlo": -4.220047646910358,
+ "macro_pubSevRlSlowhi": -2.606808554642616,
+ "macro_pubSevRlSlowabs": 3.36603731899762,
+ "macro_pubFlqMin": 0.8322028458524467,
+ "macro_pubFlqMax": 10.239170075562145,
+ "macro_pubMuMin": 0.030000000000000002,
+ "macro_pubMuMax": 10.0,
+ "macro_pubMuPre": 0.3,
+ "macro_pubWarm": 9.5,
+ "macro_pubMuJ": 0.6977190408210103,
+ "macro_pubVssCap": 0.7303482545096756,
+ "macro_pubValSac": -5.223506029546958,
+ "macro_pubSeedsSac": 10,
+ "macro_pubValTdt": -5.22815180733884,
+ "macro_pubSeedsTdt": 10,
+ "macro_pubValPpo": -6.530677390441407,
+ "macro_pubSeedsPpo": 10,
+ "macro_pubValEts": -6.366967921355315,
+ "macro_pubValFix": -5.413863469484063,
+ "macro_pubSepI": "none",
+ "macro_pubSepX": "fixed step/PPO, VSS/PPO, PPO/SAC",
+ "overlap_rule": {
+  "interp": [],
+  "extrap": [
+   [
+    "fixed_J",
+    "ppo"
+   ],
+   [
+    "huang",
+    "ppo"
+   ],
+   [
+    "ppo",
+    "sac"
+   ]
+  ]
+ }
+}

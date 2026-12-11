@@ -1,0 +1,42 @@
+{
+ "dry_run": false,
+ "plan_sha256": "b1926c63c3a585ba2ac34c18e2df1b53e095be2e782f718e823659cdd0e46979",
+ "code_sha256": "d7e69a889883ce4e37a183d04b9d8f8d997237279d813c18cfe833ca9165a3b8",
+ "manifest_sha256": "83aeb0bcd6be41482954b3c842ce45ea7ff40804d544b6c9779599d83b8b11f3",
+ "part": "extsev",
+ "bank": {
+  "interp": 910601,
+  "extrap": 910602,
+  "sev": 910603,
+  "noise": 910604
+ },
+ "profiles": {
+  "interp": 64,
+  "extrap": 64,
+  "sev": 128
+ },
+ "seeds": [
+  6100,
+  6101,
+  6102,
+  6103,
+  6104,
+  6105,
+  6106,
+  6107,
+  6108,
+  6109
+ ],
+ "delays_samples": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8
+ ],
+ "minutes": 5.60045626560847,
+ "npz_sha256": "26d3c51da011efd584e8e258947dac0a4e3247ac90d1482b44bf771f14086af7"
+}

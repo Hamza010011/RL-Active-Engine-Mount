@@ -1,0 +1,4 @@
+ppo {'lr': 0.0003, 'std0': 0.5} best val J 0.0335  (67 s)
+ppo {'lr': 0.0003, 'std0': 0.2} best val J 0.0346  (57 s)
+ppo {'lr': 0.001, 'std0': 0.5} best val J 0.0339  (55 s)
+ppo {'lr': 0.001, 'std0': 0.2} best val J 0.0324  (57 s)

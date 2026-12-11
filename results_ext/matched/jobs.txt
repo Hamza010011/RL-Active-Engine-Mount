@@ -1,0 +1,4 @@
+OMP_NUM_THREADS=1 python3 harmonic/train_matched.py scratch --seeds 0-4 > results_ext/matched/logs/scratch_0-4.log 2>&1
+OMP_NUM_THREADS=1 python3 harmonic/train_matched.py scratch --seeds 5-9 > results_ext/matched/logs/scratch_5-9.log 2>&1
+OMP_NUM_THREADS=1 python3 harmonic/train_matched.py modelfree --seeds 0-4 > results_ext/matched/logs/modelfree_0-4.log 2>&1
+OMP_NUM_THREADS=1 python3 harmonic/train_matched.py modelfree --seeds 5-9 > results_ext/matched/logs/modelfree_5-9.log 2>&1

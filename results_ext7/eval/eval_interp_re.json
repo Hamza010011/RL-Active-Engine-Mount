@@ -1,0 +1,42 @@
+{
+ "bank": {
+  "interp": 910601,
+  "extrap": 910602,
+  "sev": 910603,
+  "noise": 910604
+ },
+ "profiles": 64,
+ "seeds": [
+  6100,
+  6101,
+  6102,
+  6103,
+  6104,
+  6105,
+  6106,
+  6107,
+  6108,
+  6109
+ ],
+ "delays_samples": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8
+ ],
+ "reproduction_check": {
+  "arm": "F0",
+  "delays_samples": [
+   0,
+   4
+  ],
+  "arrays_equal": 28
+ },
+ "manifest_sha256": "e8202249af1249f5c51bfd6f2af04ca250cd0c8acccefd46ba64bf16063e4b3a",
+ "minutes": 0.7535721063613892,
+ "npz_sha256": "183abac8d377d2bc415ae7dec31a35cf3e6f36c59f6d9d83869deb5c783254bf"
+}

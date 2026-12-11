@@ -1,0 +1,48 @@
+{
+ "bank": {
+  "interp": 910601,
+  "extrap": 910602,
+  "sev": 910603,
+  "noise": 910604
+ },
+ "profiles": 64,
+ "seeds": [
+  6100,
+  6101,
+  6102,
+  6103,
+  6104,
+  6105,
+  6106,
+  6107,
+  6108,
+  6109
+ ],
+ "checkpoints": [
+  102000,
+  252000,
+  504000,
+  1002000,
+  2004000,
+  3000000
+ ],
+ "delays_samples": [
+  0,
+  4,
+  6
+ ],
+ "deterministic_policies": true,
+ "reruns_reproduced": {
+  "FR": true,
+  "RER": true
+ },
+ "check_3M": {
+  "FR|d0": "14 arrays identical",
+  "FR|d4": "14 arrays identical",
+  "RER|d0": "14 arrays identical",
+  "RER|d4": "14 arrays identical"
+ },
+ "manifest_sha256": "ab17351d5b21b4d37ddb1dca5d8d1531ab019bc003478112d9093949a796ad42",
+ "minutes": 1.3909229596455892,
+ "npz_sha256": "a84e960a7078ee93f99190c82ab3ea6796c475f441dcf96b684540f606f2a380"
+}

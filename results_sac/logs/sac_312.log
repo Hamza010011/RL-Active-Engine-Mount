@@ -1,0 +1,6 @@
+[sac modelfree] seed 312 step  102000 val J 1.4978 (best 0.8658) alpha 1.32e-02
+[sac modelfree] seed 312 step  204000 val J 1.5764 (best 0.8658) alpha 6.01e-03
+[sac modelfree] seed 312 step  300000 val J 1.7133 (best 0.8658) alpha 3.78e-03
+[sac modelfree] seed 312 step  402000 val J 1.7791 (best 0.8658) alpha 1.22e-03
+[sac modelfree] seed 312 step  504000 val J 1.6398 (best 0.8658) alpha 8.90e-04
+[sac modelfree] seed 312: 504000 steps, val J best -0.63 dB, final 2.15 dB, train 1873 s, eval 4 s

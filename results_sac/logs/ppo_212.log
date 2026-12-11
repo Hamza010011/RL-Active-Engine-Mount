@@ -1,0 +1,6 @@
+[modelfree] seed 212 step  102000 val J 1.7128 (best 0.8658)
+[modelfree] seed 212 step  204000 val J 1.7886 (best 0.8658)
+[modelfree] seed 212 step  300000 val J 0.5697 (best 0.5697)
+[modelfree] seed 212 step  402000 val J 0.5036 (best 0.5036)
+[modelfree] seed 212 step  504000 val J 0.4962 (best 0.4962)
+[modelfree] seed 212: best val J -3.04 dB (prior -0.63 dB), 504000 steps, 91 s

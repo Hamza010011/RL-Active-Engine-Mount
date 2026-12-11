@@ -1,0 +1,10 @@
+ets_hist seed 0 val J 0.0346  (14 s) p8, p9 = 0.483, 0.323
+ets_hist seed 1 val J 0.0287  (17 s) p8, p9 = -0.068, 0.343
+ets_hist seed 2 val J 0.0309  (16 s) p8, p9 = 0.242, -0.414
+ets_hist seed 3 val J 0.0321  (14 s) p8, p9 = -0.140, 0.246
+ets_hist seed 4 val J 0.0315  (15 s) p8, p9 = -0.170, -0.252
+ets_hist seed 5 val J 0.0317  (15 s) p8, p9 = 0.260, 0.104
+ets_hist seed 6 val J 0.0315  (16 s) p8, p9 = -0.145, 0.499
+ets_hist seed 7 val J 0.0369  (15 s) p8, p9 = 0.044, 0.106
+ets_hist seed 8 val J 0.0296  (15 s) p8, p9 = -0.198, -0.247
+ets_hist seed 9 val J 0.0296  (16 s) p8, p9 = -0.343, -0.390

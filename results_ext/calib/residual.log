@@ -1,0 +1,5 @@
+[residual] seed 0 step   26400 val J 0.0379 (best 0.0244)
+[residual] seed 0 step   52800 val J 0.0324 (best 0.0244)
+[residual] seed 0 step   79200 val J 0.0411 (best 0.0244)
+[residual] seed 0 step  101200 val J 0.0382 (best 0.0244)
+[residual] seed 0: best val J -16.12 dB (prior -16.12 dB), 101200 steps, 38 s

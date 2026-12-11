@@ -1,0 +1,24 @@
+2026-12-10 15:58:58 [A] start FRS seed 6100 attempt 1
+2026-12-10 15:59:00 [B] start FRS seed 6101 attempt 1
+2026-12-10 15:59:13 [A] interrupted attempt of FRS seed 6100 reset; it restarts from the beginning
+2026-12-10 15:59:13 [A] interrupted attempt of FRS seed 6101 reset; it restarts from the beginning
+2026-12-10 15:59:18 [A] start FRS seed 6100 attempt 2
+2026-12-10 15:59:21 [B] start FRS seed 6101 attempt 2
+2026-12-10 16:09:43 [A] done FRS seed 6100: 3000000 interactions, 10.4 min, finite=True, last-rollout reward -0.0760
+2026-12-10 16:09:43 [A] start FRS seed 6102 attempt 1
+2026-12-10 16:09:53 [B] done FRS seed 6101: 3000000 interactions, 10.5 min, finite=True, last-rollout reward -0.0791
+2026-12-10 16:09:53 [B] start FRS seed 6103 attempt 1
+2026-12-10 16:19:36 [A] done FRS seed 6102: 3000000 interactions, 9.9 min, finite=True, last-rollout reward -0.0986
+2026-12-10 16:19:36 [A] start FRS seed 6104 attempt 1
+2026-12-10 16:19:45 [B] done FRS seed 6103: 3000000 interactions, 9.9 min, finite=True, last-rollout reward -0.0842
+2026-12-10 16:19:45 [B] start FRS seed 6105 attempt 1
+2026-12-10 16:29:02 [A] done FRS seed 6104: 3000000 interactions, 9.4 min, finite=True, last-rollout reward -0.0725
+2026-12-10 16:29:02 [A] start FRS seed 6106 attempt 1
+2026-12-10 16:29:19 [B] done FRS seed 6105: 3000000 interactions, 9.6 min, finite=True, last-rollout reward -0.0893
+2026-12-10 16:29:19 [B] start FRS seed 6107 attempt 1
+2026-12-10 16:39:29 [A] done FRS seed 6106: 3000000 interactions, 10.5 min, finite=True, last-rollout reward -0.0851
+2026-12-10 16:39:29 [A] start FRS seed 6108 attempt 1
+2026-12-10 16:39:44 [B] done FRS seed 6107: 3000000 interactions, 10.4 min, finite=True, last-rollout reward -0.0855
+2026-12-10 16:39:44 [B] start FRS seed 6109 attempt 1
+2026-12-10 16:49:03 [A] done FRS seed 6108: 3000000 interactions, 9.6 min, finite=True, last-rollout reward -0.2388
+2026-12-10 16:49:23 [B] done FRS seed 6109: 3000000 interactions, 9.7 min, finite=True, last-rollout reward -0.1083

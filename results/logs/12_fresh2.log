@@ -1,0 +1,9 @@
+evaluated interp
+evaluated extrap
+evaluated sev
+C1 ppo_hist vs ppo | abrupt-switch +0.072 [-0.200, +0.380] -> no detected difference | overall -0.017 [-0.162, +0.131] -> exploratory (primary not rejected)
+C2 ets_hist vs ets | abrupt-switch +0.208 [-0.244, +0.737] -> no detected difference | overall -0.005 [-0.288, +0.289] -> exploratory (primary not rejected)
+C3 ppo_hist vs ets_hist | abrupt-switch -0.084 [-0.587, +0.352] -> no detected difference | overall +0.032 [-0.318, +0.302] -> exploratory (primary not rejected)
+C4 ppo_res vs ets | abrupt-switch +0.202 [-0.141, +0.588] -> no detected difference | overall -0.117 [-0.301, +0.029] -> exploratory (primary not rejected)
+C5 ppo_res vs ppo_matched | abrupt-switch +0.085 [-0.233, +0.501] -> no detected difference | overall -0.205 [-0.428, -0.008] -> exploratory (primary not rejected)
+fresh2 evaluation written

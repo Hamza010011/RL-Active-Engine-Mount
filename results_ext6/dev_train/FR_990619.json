@@ -1,0 +1,37 @@
+{
+ "arm": "FR",
+ "seed": 990619,
+ "env_seed": 993619,
+ "delay": "rand",
+ "lags": "none",
+ "obs_dim": 39,
+ "steps": 12000,
+ "rollouts": 2,
+ "hp": {
+  "lr": 0.001,
+  "std0": 0.02
+ },
+ "finite": true,
+ "checkpoint": "final",
+ "policy_file": "results_ext6/dev_train/policies/FR_990619_final.npz",
+ "policy_sha256": "dc3284a3cb141f661b490896f6694b63ed7bfd512d02745b6ba59e77e6f2a7d7",
+ "plan_sha256": "dev",
+ "code_sha256": "d7e69a889883ce4e37a183d04b9d8f8d997237279d813c18cfe833ca9165a3b8",
+ "attempt": 1,
+ "seconds": 1.6841254234313965,
+ "utc_end": "2026-12-04 17:45:19",
+ "worker": "A",
+ "python": "3.13.18",
+ "numpy": "2.5.3",
+ "train_reward_per_rollout": [
+  -1.2541311036770557,
+  -1.183565978257459
+ ],
+ "delay_counts": [
+  3,
+  7,
+  5,
+  7,
+  10
+ ]
+}

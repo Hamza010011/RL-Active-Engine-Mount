@@ -1,0 +1,6 @@
+ppo_matched seed 0 val J 0.0321  (164 s, 976800 interactions)
+ppo_matched seed 1 val J 0.0310  (164 s, 976800 interactions)
+ppo_matched seed 2 val J 0.0311  (177 s, 976800 interactions)
+ppo_matched seed 3 val J 0.0326  (173 s, 976800 interactions)
+ppo_matched seed 4 val J 0.0318  (167 s, 976800 interactions)
+ppo_matched seed 5 val J 0.0317  (163 s, 976800 interactions)

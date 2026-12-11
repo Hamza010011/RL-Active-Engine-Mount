@@ -1,0 +1,6 @@
+[td3 modelfree] seed 4 step  102000 val J 1.5072 (best 0.8658)
+[td3 modelfree] seed 4 step  204000 val J 1.5236 (best 0.8658)
+[td3 modelfree] seed 4 step  300000 val J 1.3388 (best 0.8658)
+[td3 modelfree] seed 4 step  402000 val J 1.5000 (best 0.8658)
+[td3 modelfree] seed 4 step  504000 val J 1.5253 (best 0.8658)
+[td3 modelfree] seed 4: 504000 steps, val J best -0.63 dB, final 1.83 dB, train 331 s, eval 4 s

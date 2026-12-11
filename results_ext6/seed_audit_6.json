@@ -1,0 +1,31 @@
+{
+ "scope": "this workspace, 4 December 2026 UTC",
+ "reserved_bank": [
+  910601,
+  910602,
+  910603,
+  910604
+ ],
+ "text_files_containing_reserved_bank_values": 0,
+ "scratch_values": [
+  990601,
+  990602,
+  990603
+ ],
+ "scratch_values_as_seeds": 0,
+ "scratch_note": "two numeric substrings inside floating-point numbers (results_ext/fresh3/summary.json, results/policies/sac_4.json), not seeds",
+ "new_training_seeds": [
+  6100,
+  6101,
+  6102,
+  6103,
+  6104,
+  6105,
+  6106,
+  6107,
+  6108,
+  6109
+ ],
+ "recorded_training_seeds_overlapping": 0,
+ "limits": "does not certify unavailable runs, other workspaces or every historical random draw"
+}

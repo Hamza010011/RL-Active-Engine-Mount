@@ -1,0 +1,5 @@
+[scratch] seed 0: 501600 steps, val J best -10.35 dB, final -10.35 dB, 129 s
+[scratch] seed 1: 501600 steps, val J best -11.23 dB, final -11.23 dB, 124 s
+[scratch] seed 2: 501600 steps, val J best -11.43 dB, final -11.43 dB, 110 s
+[scratch] seed 3: 501600 steps, val J best -11.56 dB, final -11.56 dB, 120 s
+[scratch] seed 4: 501600 steps, val J best -11.78 dB, final -11.78 dB, 112 s

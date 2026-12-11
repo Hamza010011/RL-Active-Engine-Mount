@@ -1,0 +1,7 @@
+{
+ "A_constant_delay_reproduction": "4/4 stored arrays identical",
+ "B_delay_step_reproduction": "12/12 stored arrays identical",
+ "C_occupancy_max_abs_deviation_from_0.2": 0.0027708333333333335,
+ "C_occupancy_max_abs_deviation_blocks_150_250": 0.0027708333333333335,
+ "minutes": 0.1992576559384664
+}

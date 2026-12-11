@@ -1,0 +1,4 @@
+python3 harmonic/train_sac.py modelfree --seeds 303-303 --steps 504000 --lr 3e-4 --h -3 --updates 4 --out results_sac/tune_sac > results_sac/logs/sac_303.log 2>&1 && echo done sac G=4 lr=3e-4 h=-3: $(tail -1 results_sac/logs/sac_303.log)
+python3 harmonic/train_sac.py modelfree --seeds 304-304 --steps 504000 --lr 1e-3 --h -1 --updates 4 --out results_sac/tune_sac > results_sac/logs/sac_304.log 2>&1 && echo done sac G=4 lr=1e-3 h=-1: $(tail -1 results_sac/logs/sac_304.log)
+python3 harmonic/train_sac.py modelfree --seeds 305-305 --steps 504000 --lr 1e-3 --h -2 --updates 4 --out results_sac/tune_sac > results_sac/logs/sac_305.log 2>&1 && echo done sac G=4 lr=1e-3 h=-2: $(tail -1 results_sac/logs/sac_305.log)
+python3 harmonic/train_sac.py modelfree --seeds 306-306 --steps 504000 --lr 1e-3 --h -3 --updates 4 --out results_sac/tune_sac > results_sac/logs/sac_306.log 2>&1 && echo done sac G=4 lr=1e-3 h=-3: $(tail -1 results_sac/logs/sac_306.log)

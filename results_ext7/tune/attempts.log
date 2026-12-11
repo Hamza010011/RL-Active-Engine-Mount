@@ -1,0 +1,48 @@
+2026-12-10 01:14:19 [A] start RE0_lr0.0001_s7001
+2026-12-10 01:14:19 [B] start RE0_lr0.0001_s7002
+2026-12-10 01:16:52 [A] done RE0_lr0.0001_s7001: 1002000 interactions, 2.5 min, final validation J -11.31 dB
+2026-12-10 01:16:52 [A] start RE0_lr0.0003_s7003
+2026-12-10 01:16:54 [B] done RE0_lr0.0001_s7002: 1002000 interactions, 2.6 min, final validation J -11.11 dB
+2026-12-10 01:16:54 [B] start RE0_lr0.0003_s7004
+2026-12-10 01:19:21 [A] done RE0_lr0.0003_s7003: 1002000 interactions, 2.5 min, final validation J -11.54 dB
+2026-12-10 01:19:21 [A] start RE0_lr0.001_s7005
+2026-12-10 01:19:24 [B] done RE0_lr0.0003_s7004: 1002000 interactions, 2.5 min, final validation J -11.09 dB
+2026-12-10 01:19:24 [B] start RE0_lr0.001_s7006
+2026-12-10 01:21:52 [A] done RE0_lr0.001_s7005: 1002000 interactions, 2.5 min, final validation J -9.18 dB
+2026-12-10 01:21:52 [A] start RE0_lr0.003_s7007
+2026-12-10 01:21:56 [B] done RE0_lr0.001_s7006: 1002000 interactions, 2.5 min, final validation J -6.70 dB
+2026-12-10 01:21:56 [B] start RE0_lr0.003_s7008
+2026-12-10 01:24:21 [A] done RE0_lr0.003_s7007: 1002000 interactions, 2.5 min, final validation J 0.75 dB
+2026-12-10 01:24:21 [A] start RE0_lr0.01_s7009
+2026-12-10 01:24:25 [B] done RE0_lr0.003_s7008: 1002000 interactions, 2.5 min, final validation J 2.97 dB
+2026-12-10 01:24:25 [B] start RE0_lr0.01_s7010
+2026-12-10 01:26:53 [A] done RE0_lr0.01_s7009: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+2026-12-10 01:26:53 [A] start RE0_lr0.03_s7011
+2026-12-10 01:26:55 [B] done RE0_lr0.01_s7010: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+2026-12-10 01:26:55 [B] start RE0_lr0.03_s7012
+2026-12-10 01:29:27 [A] done RE0_lr0.03_s7011: 1002000 interactions, 2.6 min, final validation J 3.01 dB
+2026-12-10 01:29:27 [A] start RER_lr0.0001_s7021
+2026-12-10 01:29:28 [B] done RE0_lr0.03_s7012: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+2026-12-10 01:29:28 [B] start RER_lr0.0001_s7022
+2026-12-10 01:32:04 [B] done RER_lr0.0001_s7022: 1002000 interactions, 2.6 min, final validation J -9.63 dB
+2026-12-10 01:32:04 [B] start RER_lr0.0003_s7023
+2026-12-10 01:32:05 [A] done RER_lr0.0001_s7021: 1002000 interactions, 2.6 min, final validation J -11.03 dB
+2026-12-10 01:32:05 [A] start RER_lr0.0003_s7024
+2026-12-10 01:34:40 [B] done RER_lr0.0003_s7023: 1002000 interactions, 2.6 min, final validation J -12.02 dB
+2026-12-10 01:34:40 [B] start RER_lr0.001_s7025
+2026-12-10 01:34:43 [A] done RER_lr0.0003_s7024: 1002000 interactions, 2.6 min, final validation J -11.53 dB
+2026-12-10 01:34:43 [A] start RER_lr0.001_s7026
+2026-12-10 01:37:14 [B] done RER_lr0.001_s7025: 1002000 interactions, 2.6 min, final validation J -6.54 dB
+2026-12-10 01:37:14 [B] start RER_lr0.003_s7027
+2026-12-10 01:37:19 [A] done RER_lr0.001_s7026: 1002000 interactions, 2.6 min, final validation J -8.03 dB
+2026-12-10 01:37:19 [A] start RER_lr0.003_s7028
+2026-12-10 01:39:48 [B] done RER_lr0.003_s7027: 1002000 interactions, 2.6 min, final validation J 3.01 dB
+2026-12-10 01:39:48 [B] start RER_lr0.01_s7029
+2026-12-10 01:39:54 [A] done RER_lr0.003_s7028: 1002000 interactions, 2.6 min, final validation J 3.01 dB
+2026-12-10 01:39:54 [A] start RER_lr0.01_s7030
+2026-12-10 01:42:21 [B] done RER_lr0.01_s7029: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+2026-12-10 01:42:21 [B] start RER_lr0.03_s7031
+2026-12-10 01:42:29 [A] done RER_lr0.01_s7030: 1002000 interactions, 2.6 min, final validation J 3.01 dB
+2026-12-10 01:42:29 [A] start RER_lr0.03_s7032
+2026-12-10 01:44:54 [B] done RER_lr0.03_s7031: 1002000 interactions, 2.5 min, final validation J 3.01 dB
+2026-12-10 01:45:03 [A] done RER_lr0.03_s7032: 1002000 interactions, 2.6 min, final validation J 3.01 dB

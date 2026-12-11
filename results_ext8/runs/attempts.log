@@ -1,0 +1,40 @@
+2026-12-10 03:55:23 [A] start FR seed 6100
+2026-12-10 03:55:23 [B] start RER seed 6100
+2026-12-10 04:02:28 [B] done RER seed 6100: 3000000 interactions, 7.1 min, final equals stored: True
+2026-12-10 04:02:28 [B] start FR seed 6101
+2026-12-10 04:03:46 [A] done FR seed 6100: 3000000 interactions, 8.4 min, final equals stored: True
+2026-12-10 04:03:46 [A] start RER seed 6101
+2026-12-10 04:10:39 [B] done FR seed 6101: 3000000 interactions, 8.2 min, final equals stored: True
+2026-12-10 04:10:39 [B] start FR seed 6102
+2026-12-10 04:10:47 [A] done RER seed 6101: 3000000 interactions, 7.0 min, final equals stored: True
+2026-12-10 04:10:47 [A] start RER seed 6102
+2026-12-10 04:17:33 [A] done RER seed 6102: 3000000 interactions, 6.8 min, final equals stored: True
+2026-12-10 04:17:33 [A] start FR seed 6103
+2026-12-10 04:18:36 [B] done FR seed 6102: 3000000 interactions, 7.9 min, final equals stored: True
+2026-12-10 04:18:36 [B] start RER seed 6103
+2026-12-10 04:25:30 [B] done RER seed 6103: 3000000 interactions, 6.9 min, final equals stored: True
+2026-12-10 04:25:30 [B] start FR seed 6104
+2026-12-10 04:25:40 [A] done FR seed 6103: 3000000 interactions, 8.1 min, final equals stored: True
+2026-12-10 04:25:40 [A] start RER seed 6104
+2026-12-10 04:32:39 [A] done RER seed 6104: 3000000 interactions, 7.0 min, final equals stored: True
+2026-12-10 04:32:39 [A] start FR seed 6105
+2026-12-10 04:33:34 [B] done FR seed 6104: 3000000 interactions, 8.1 min, final equals stored: True
+2026-12-10 04:33:34 [B] start RER seed 6105
+2026-12-10 04:40:21 [B] done RER seed 6105: 3000000 interactions, 6.8 min, final equals stored: True
+2026-12-10 04:40:21 [B] start FR seed 6106
+2026-12-10 04:40:39 [A] done FR seed 6105: 3000000 interactions, 8.0 min, final equals stored: True
+2026-12-10 04:40:39 [A] start RER seed 6106
+2026-12-10 04:47:19 [A] done RER seed 6106: 3000000 interactions, 6.7 min, final equals stored: True
+2026-12-10 04:47:19 [A] start FR seed 6107
+2026-12-10 04:48:00 [B] done FR seed 6106: 3000000 interactions, 7.6 min, final equals stored: True
+2026-12-10 04:48:00 [B] start RER seed 6107
+2026-12-10 04:54:47 [B] done RER seed 6107: 3000000 interactions, 6.8 min, final equals stored: True
+2026-12-10 04:54:47 [B] start FR seed 6108
+2026-12-10 04:55:17 [A] done FR seed 6107: 3000000 interactions, 8.0 min, final equals stored: True
+2026-12-10 04:55:17 [A] start RER seed 6108
+2026-12-10 05:02:22 [A] done RER seed 6108: 3000000 interactions, 7.1 min, final equals stored: True
+2026-12-10 05:02:22 [A] start FR seed 6109
+2026-12-10 05:02:58 [B] done FR seed 6108: 3000000 interactions, 8.2 min, final equals stored: True
+2026-12-10 05:02:58 [B] start RER seed 6109
+2026-12-10 05:09:42 [B] done RER seed 6109: 3000000 interactions, 6.7 min, final equals stored: True
+2026-12-10 05:10:20 [A] done FR seed 6109: 3000000 interactions, 8.0 min, final equals stored: True
